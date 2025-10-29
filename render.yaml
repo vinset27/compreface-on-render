@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: compreface
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: POSTGRES_USER
+        value: compreface
+      - key: POSTGRES_PASSWORD
+        value: compreface
+      - key: POSTGRES_DB
+        value: compreface
